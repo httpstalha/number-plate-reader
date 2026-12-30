@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "number-plate-reader"
+version = "0.1.0"
+description = "Offline computer-vision number plate reader for Pakistani parking and security gates: synthetic plate generation, hand-written preprocessing (Otsu, morphology, connected components), template-matching OCR with format-aware correction, plate parsing with Roman Urdu summaries, and a vehicle entry/exit gate log with allowlist/blocklist and analytics, via FastAPI, Streamlit and CLI. numpy + Pillow only, no OpenCV."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Talha Mazhar" }]
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "pydantic>=2.6",
+    "httpx>=0.27",
+    "streamlit>=1.33",
+    "numpy>=1.26",
+    "Pillow>=10.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+number-plate-reader = "number_plate_reader.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

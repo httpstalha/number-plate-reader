@@ -1,0 +1,10 @@
+plate,entry_time,exit_time,vehicle_type,gate,owner_name
+LEA-1234,2026-12-29T07:05,2026-12-29T08:40,car,main,Ali Raza (sample)
+ICT-456,2026-12-29T07:40,2026-12-29T11:10,car,main,Sara Khan (sample)
+ABC-123,2026-12-29T08:15,,bike,side,Usman Tariq (sample)
+LEA-1234,2026-12-29T10:02,2026-12-29T12:12,car,main,Ali Raza (sample)
+RWP-7788,2026-12-29T11:30,2026-12-29T12:15,car,main,Guest (sample)
+FSD-9012,2026-12-29T12:10,,truck,cargo,Bilal Ahmed (sample)
+LEA-1234,2026-12-29T14:45,,car,main,Ali Raza (sample)
+KHI-3345,2026-12-29T16:20,2026-12-29T17:20,car,main,Guest (sample)
+BWP-2211,2026-12-29T04:30,,car,main,Overstay Demo (sample)
